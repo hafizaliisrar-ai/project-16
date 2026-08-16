@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Study Progress Dashboard </title>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    
+    <style>
+        body {
+            background-color: lightcyan;
+            font-family: Arial, sans-serif;
+        }
+        .jumbotron {
+            background-color: lightpink;
+            border-left: 10px solid darkred;
+        }
+        .jumbotron h1 {
+            color: darkred;
+        }
+    
+        .section-title {
+            color: crimson;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-decoration: underline;
+        }
+        p {
+            font-weight: bold;
+            margin-bottom: 4px;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="jumbotron jumbotron-fluid">
+        <div class="container">
+            <h1>My Study Progress Dashboard</h1>
+            <p class="lead">Track your subjects, completed lessons, and learning progress in one place.</p>
+    
+
+            <button class="btn btn-primary">Accounting</button>
+            <button class="btn btn-success">Banking</button>
+            <button class="btn btn-warning">Economics</button>
+            <button class="btn btn-danger">Principles of Commerce</button>
+        </div>
+    </div>
+    
+    <div class="container">
+    
+
+        <h2 class="section-title">Lessons Completed <span class="badge badge-danger">25</span></h2>
+    
+        <p>Accounting<span class="badge badge-primary">10 lessons</span></p>
+        <p>Banking <span class="badge badge-success">8 lessons</span></p>
+        <p>Economics <span class="badge badge-warning">6 lessons</span></p>
+        <p>Principles of commerce<span class="badge badge-info">4 lessons</span></p>
+    
+    
+        <h2 class="section-title">Subject Progress</h2>
+    
+        <p>Accounting</p>
+        <div class="progress mb-3">
+            <div class="progress-bar bg-primary" style="width: 100%">100%</div>
+        </div>
+    
+        <p>Banking</p>
+        <div class="progress mb-3">
+            <div class="progress-bar bg-success" style="width: 80%">80%</div>
+        </div>
+    
+        <p>Economics</p>
+        <div class="progress mb-3">
+            <div class="progress-bar bg-warning" style="width: 60%">60%</div>
+        </div>
+    
+        <p>Principles Of Commerce</p>
+        <div class="progress mb-3">
+            <div class="progress-bar bg-danger" style="width: 40%">40%</div>
+        </div>
+    
+    </div>
+    
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    
+</body>
+</html>
